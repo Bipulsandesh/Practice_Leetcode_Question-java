@@ -217,6 +217,7 @@
 | [1980-find-unique-binary-string](https://github.com/Bipulsandesh/Practice_Leetcode_Question-java/tree/master/1980-find-unique-binary-string) |
 | [2021-remove-all-occurrences-of-a-substring](https://github.com/Bipulsandesh/Practice_Leetcode_Question-java/tree/master/2021-remove-all-occurrences-of-a-substring) |
 | [2059-unique-length-3-palindromic-subsequences](https://github.com/Bipulsandesh/Practice_Leetcode_Question-java/tree/master/2059-unique-length-3-palindromic-subsequences) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Bipulsandesh/Practice_Leetcode_Question-java/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2075-decode-the-slanted-ciphertext](https://github.com/Bipulsandesh/Practice_Leetcode_Question-java/tree/master/2075-decode-the-slanted-ciphertext) |
 | [2079-delete-duplicate-folders-in-system](https://github.com/Bipulsandesh/Practice_Leetcode_Question-java/tree/master/2079-delete-duplicate-folders-in-system) |
 | [2107-find-unique-binary-string](https://github.com/Bipulsandesh/Practice_Leetcode_Question-java/tree/master/2107-find-unique-binary-string) |
@@ -1184,6 +1185,7 @@
 | [1871-jump-game-vii](https://github.com/Bipulsandesh/Practice_Leetcode_Question-java/tree/master/1871-jump-game-vii) |
 | [1986-largest-color-value-in-a-directed-graph](https://github.com/Bipulsandesh/Practice_Leetcode_Question-java/tree/master/1986-largest-color-value-in-a-directed-graph) |
 | [2028-the-earliest-and-latest-rounds-where-players-compete](https://github.com/Bipulsandesh/Practice_Leetcode_Question-java/tree/master/2028-the-earliest-and-latest-rounds-where-players-compete) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Bipulsandesh/Practice_Leetcode_Question-java/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2061-painting-a-grid-with-three-different-colors](https://github.com/Bipulsandesh/Practice_Leetcode_Question-java/tree/master/2061-painting-a-grid-with-three-different-colors) |
 | [2090-number-of-ways-to-arrive-at-destination](https://github.com/Bipulsandesh/Practice_Leetcode_Question-java/tree/master/2090-number-of-ways-to-arrive-at-destination) |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/Bipulsandesh/Practice_Leetcode_Question-java/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
